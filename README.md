@@ -37,7 +37,7 @@ O CPM é a média das sete colunas.
    −1000 a 400 HU. Assim o modelo ganha contexto 3D sem o custo de uma rede 3D.
 3. **Divisão por exame.** Os subconjuntos 0–6 servem para treino, o 7 para validação e o 8–9 para
    teste. Nenhum paciente aparece em dois conjuntos.
-4. **Treino.** O YOLO11 parte de pesos pré-treinados no COCO. Os modelos foram treinados no Kaggle
+4. **Treino.** O YOLO11 parte de pesos pré-treinados no COCO. Os modelos foram treinados no Kaggle e em um computador pessoal
    com as sementes 42 e 123.
 5. **Avaliação por exame.** As detecções de cortes vizinhos são agrupadas em candidatos 3D, e o
    resultado é medido pela curva FROC e pelo CPM, como no desafio LUNA16.
