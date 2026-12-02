@@ -5,3 +5,6 @@ PyYAML>=6.0
 matplotlib>=3.8
 ultralytics>=8.3      # instala o PyTorch; para GPU, instale antes o PyTorch com CUDA
 pytest>=8.0
+streamlit>=1.50     # aplicativo de visualização (app/app.py)
+plotly>=5.20
+pandas>=2.0
